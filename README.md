@@ -6,7 +6,7 @@ I engineer algorithms, distributed systems, and local-first AI software from fir
 
 If a problem is worth solving, I formalize the math, build the system, and ship it.
 
-My primary stack is C++, Python, TypeScript, React, Kotlin, and PyTorch. My daily workflow runs on Neovim (LazyVim) on Apple Silicon, Obsidian for technical notes, and Figma for interface design.
+My primary stack is C++, Python, and PyTorch.
 
 I have built projects across ML, native mobile, and web systems, with a primary focus on [my-ai-notes](https://github.com/hashmat-shaik/my-ai-notes)—an in-browser research and note-synthesis extension powered by local LLMs.
 
