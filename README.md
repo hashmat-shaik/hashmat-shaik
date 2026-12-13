@@ -12,11 +12,9 @@ I have built projects across ML, native mobile, and web systems, with a primary 
 
 For research discussions, engineering roles, or collaborations, connect with me on [LinkedIn](https://www.linkedin.com/in/hashmat-shaik-8837a1380).
 
-**Beyond the Terminal:**
-
 * **Discipline:** I like to train my arms everyday!
 * **Reading:** Linear algebra, deep learning theory, and distributed systems architecture.
-* **Focus:** Competitive programming (DP, graph algorithms, number theory) and local-first tooling.
+* **Focus:** Competitive programming and local-first tooling.
 * **Downtime:** *One Piece* and *The Mentalist*.
 
 <!--
